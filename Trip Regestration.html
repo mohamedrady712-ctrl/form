@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <form action="" method="POST" enctype="multipart/form-data">
+    <h1>Prepare your next trip with me...</h1>
+    <p>Please take a moment to get in touch, I will get back to you shortly.</p>
+
+    <div class="column">
+
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" name="name" id="name" required placeholder="Enter your name">
+      </div>
+
+      <div>
+        <label for="the-email">Email Address</label>
+        <input type="email" name="email" id="the-email" required placeholder="Enter your mail">
+      </div>
+
+      <div>
+        <label for="the-phone">Phone Number</label>
+        <input type="tel" name="phone" id="the-phone" placeholder="Enter your phone number">
+      </div>
+
+      <div>
+        <label>Gender</label>
+        <div>
+          <input type="radio" name="gender" id="male" value="male">
+          <label class="inline-label" for="male">Male</label>
+        </div>
+        <div>
+          <input type="radio" name="gender" id="female" value="female">
+          <label class="inline-label" for="female">Female</label>
+        </div>
+      </div>
+
+      <div>
+        <label for="arrival-date">Arriving Date</label>
+        <input type="date" name="arrival-date" id="arrival-date">
+      </div>
+
+      <div>
+        <label for="departure-date">Departure Date</label>
+        <input type="date" name="departure-date" id="departure-date">
+      </div>
+
+      <div>
+        <label for="profile-pic">Profile Picture</label>
+        <input id="profile-pic" type="file" name="profile-pic" accept="image/*">
+      </div>
+
+      <div>
+        <label for="passport">Passport</label>
+        <input id="passport" type="file" name="passport" accept=".pdf,.jpg,.png">
+      </div>
+
+      <div>
+        <label for="visa">Visa</label>
+        <input id="visa" type="file" name="visa" accept=".pdf,.jpg,.png">
+      </div>
+
+      <div>
+        <label for="id-card">National ID Card</label>
+        <input id="id-card" type="file" name="id-card" accept=".pdf,.jpg,.png">
+      </div>
+
+      <div>
+        <label for="travel-plan">Travel Plan / Itinerary</label>
+        <input id="travel-plan" type="file" name="travel-plan" accept=".pdf,.doc,.docx">
+      </div>
+
+      <div>
+        <label for="insurance">Travel Insurance</label>
+        <input id="insurance" type="file" name="insurance" accept=".pdf,.jpg,.png">
+      </div>
+
+      <div>
+        <label for="ticket">Flight Ticket</label>
+        <input id="ticket" type="file" name="ticket" accept=".pdf,.jpg,.png">
+      </div>
+
+      <div>
+        <label for="payment-proof">Payment Proof</label>
+        <input id="payment-proof" type="file" name="payment-proof" accept=".pdf,.jpg,.png">
+      </div>
+
+      <div>
+        <label for="Cities">Where would you like to Travel?</label>
+        <select name="Cities" id="Cities">
+          <option value="">Choose one</option>
+          <option value="Luxor">Luxor</option>
+          <option value="Cairo">Cairo</option>
+          <option value="Alexandria">Alexandria</option>
+          <option value="Aswan">Aswan</option>
+          <option value="Sohag">Sohag</option>
+          <option value="Sharm El-Sheikh">Sharm El-Sheikh</option>
+          <option value="Minya">Minya</option>
+          <option value="Giza">Giza</option>
+          <option value="Suez">Suez</option>
+          <option value="Hurghada">Hurghada</option>
+          <option value="Faiyum"> Faiyum</option>
+          <option value="Minya">Minya</option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="column">
+
+      <div>
+        <label>
+          Please check the services that you need
+        </label>
+        <div>
+          <input type="checkbox" name="Airline-Tickets" id="Airline-Tickets">
+          <label class="inline-label" for="Airline-Tickets">Airline Tickets</label>
+        </div>
+        <div>
+          <input type="checkbox" name="Rental-Car" id="Rental-Car">
+          <label class="inline-label" for="Rental-Car">Rental Car</label>
+        </div>
+        <div>
+          <input type="checkbox" name="Hotel-Accommodations" id="Hotel-Accommodations">
+          <label class="inline-label" for="Hotel-Accommodations">Hotel Accommodations</label>
+        </div>
+      </div>
+
+      <div>
+        <label>
+          How will you travel?
+        </label>
+        <div>
+          <input type="radio" name="How-will-you-travel" id="Plane" value="Plane">
+          <label class="inline-label" for="Plane">Plane</label>
+        </div>
+
+        <div>
+          <input type="radio" name="How-will-you-travel" id="Train" value="Train">
+          <label class="inline-label" for="Train">Train</label>
+        </div>
+        <div>
+          <input type="radio" name="How-will-you-travel" id="Bus" value="Bus">
+          <label class="inline-label" for="Bus">Bus</label>
+        </div>
+        <div>
+          <input type="radio" name="How-will-you-travel" id="Car" value="Car">
+          <label class="inline-label" for="Car">Car</label>
+        </div>
+
+      </div>
+      <div>
+        <label>
+          What kind of payment arrangement would you like?
+        </label>
+        <div>
+          <input type="radio" name="What-kind-of-payment" id="BOOK-NOW" value="BOOK NOW, PAY NOW">
+          <label class="inline-label" for="BOOK-NOW">BOOK NOW, PAY NOW</label>
+        </div>
+        <div>
+          <input type="radio" name="What-kind-of-payment" id="DEPOSIT-NOW" value="DEPOSIT NOW">
+          <label class="inline-label" for="DEPOSIT-NOW">DEPOSIT NOW, PAY INSTALLMENTS</label>
+        </div>
+      </div>
+      <div>
+        <label>
+          How would you like to be contacted?
+        </label>
+        <div>
+          <input type="radio" name="How-would-you-like-to-be-contacted" id="Email" value="Email">
+          <label class="inline-label" for="Email">Email</label>
+        </div>
+        <div>
+          <input type="radio" name="How-would-you-like-to-be-contacted" id="Phone" value="Phone">
+          <label class="inline-label" for="Phone">Phone</label>
+        </div>
+        <div>
+          <input type="radio" name="How-would-you-like-to-be-contacted" id="Text" value="Text">
+          <label class="inline-label" for="Text">Text Messaging</label>
+        </div>
+      </div>
+
+      <div>
+        <label for="url">Personal Website</label>
+        <input type="url" name="url" id="url">
+      </div>
+
+      <div>
+        <label for="the-message">Leave a Message</label>
+        <textarea name="message" id="the-message"></textarea>
+      </div>
+      <div>
+        <label>
+          <input type="checkbox" name="newsletter" value="yes"> Join our mailing list?
+        </label>
+      </div>
+
+    </div>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+  </form>
+</body>
+</html>
